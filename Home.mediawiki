@@ -1,1 +1,2 @@
 Welcome to the ipc_solver wiki!
+A->A
